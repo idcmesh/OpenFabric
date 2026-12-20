@@ -1,0 +1,81 @@
+{
+  "ai-gpu-cluster-fiber-calculator": {
+    "title": "B300 · dual-plane baseline",
+    "config": {},
+    "mode": "Quick Estimate"
+  },
+  "b300-optics-calculator": {
+    "title": "DGX B300 Optics Calculator",
+    "config": {
+      "spare": 0
+    },
+    "mode": "Quick Estimate"
+  },
+  "gb300-nvl72-fiber-calculator": {
+    "title": "GB300 NVL72 Fiber Calculator",
+    "config": {
+      "preset": "GB300 NVL72"
+    },
+    "mode": "Quick Estimate"
+  },
+  "vera-rubin-network-calculator": {
+    "title": "Vera Rubin Network Calculator",
+    "config": {
+      "preset": "Vera Rubin NVL72"
+    },
+    "mode": "Quick Estimate"
+  },
+  "800g-transceiver-calculator": {
+    "title": "800G Transceiver Calculator",
+    "config": {
+      "preset": "DGX B300 XDR"
+    },
+    "mode": "Quick Estimate"
+  },
+  "1-6t-transceiver-calculator": {
+    "title": "1.6T Transceiver Calculator",
+    "config": {
+      "preset": "Custom Architecture",
+      "down": 1600,
+      "up": 1600
+    },
+    "mode": "Quick Estimate"
+  },
+  "leaf-spine-calculator": {
+    "title": "Leaf-Spine Calculator",
+    "config": {
+      "preset": "Custom Architecture",
+      "ratio": 2
+    },
+    "mode": "Quick Estimate"
+  },
+  "osfp-breakout-planner": {
+    "title": "OSFP Breakout Planner",
+    "config": {
+      "preset": "DGX B300 XDR",
+      "quantity": 512
+    },
+    "mode": "Quick Estimate"
+  },
+  "optical-bom-audit": {
+    "title": "Optical BOM Auditor",
+    "config": {},
+    "mode": "BOM Audit"
+  },
+  "cpo-vs-pluggable": {
+    "title": "CPO vs Pluggable Optics",
+    "config": {
+      "preset": "DGX B300 XDR",
+      "leaf": "Q3450",
+      "spine": "Q3450"
+    },
+    "mode": "Quick Estimate"
+  },
+  "reference-designs": {
+    "title": "NVIDIA Reference Designs",
+    "config": {
+      "spare": 0
+    },
+    "mode": "Reference"
+  }
+}

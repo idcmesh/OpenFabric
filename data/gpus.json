@@ -1,0 +1,102 @@
+{
+  "B300": {
+    "gpus": 8,
+    "density": 4,
+    "nics": 8,
+    "cages": 8,
+    "ports": 16,
+    "hostGroup": 2,
+    "rails": 8,
+    "rackScale": false
+  },
+  "B300-XDR": {
+    "gpus": 8,
+    "density": 4,
+    "nics": 8,
+    "cages": 8,
+    "ports": 8,
+    "hostGroup": 1,
+    "rails": 8,
+    "rackScale": false
+  },
+  "H100": {
+    "gpus": 8,
+    "density": 4,
+    "nics": 8,
+    "cages": 4,
+    "ports": 8,
+    "hostGroup": 2,
+    "rails": 8,
+    "rackScale": false
+  },
+  "H200": {
+    "gpus": 8,
+    "density": 4,
+    "nics": 8,
+    "cages": 4,
+    "ports": 8,
+    "hostGroup": 2,
+    "rails": 8,
+    "rackScale": false
+  },
+  "B200": {
+    "gpus": 8,
+    "density": 4,
+    "nics": 8,
+    "cages": 4,
+    "ports": 8,
+    "hostGroup": 2,
+    "rails": 8,
+    "rackScale": false
+  },
+  "GB200": {
+    "gpus": 4,
+    "density": 18,
+    "nics": 4,
+    "cages": 4,
+    "ports": 4,
+    "hostGroup": 1,
+    "rails": 4,
+    "rackScale": true
+  },
+  "GB300": {
+    "gpus": 4,
+    "density": 18,
+    "nics": 4,
+    "cages": 4,
+    "ports": 4,
+    "hostGroup": 1,
+    "rails": 4,
+    "rackScale": true
+  },
+  "HGX B300": {
+    "gpus": 8,
+    "density": 4,
+    "nics": 8,
+    "cages": 8,
+    "ports": 8,
+    "hostGroup": 1,
+    "rails": 1,
+    "rackScale": false
+  },
+  "Vera Rubin": {
+    "gpus": 4,
+    "density": 18,
+    "nics": 8,
+    "cages": 4,
+    "ports": 8,
+    "hostGroup": 2,
+    "rails": 8,
+    "rackScale": true
+  },
+  "Generic": {
+    "gpus": 8,
+    "density": 4,
+    "nics": 8,
+    "cages": 8,
+    "ports": 8,
+    "hostGroup": 1,
+    "rails": 1,
+    "rackScale": false
+  }
+}

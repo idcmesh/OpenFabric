@@ -1,0 +1,213 @@
+{
+  "auto": {
+    "100": "DR1",
+    "200": "DR2",
+    "400": "DR4",
+    "800": "DR4",
+    "1600": "DR8"
+  },
+  "pmds": {
+    "DR1": {
+      "lanes": 1,
+      "active": 2,
+      "fiber": "OS2",
+      "connector": "LC",
+      "reach": 500
+    },
+    "DR2": {
+      "lanes": 2,
+      "active": 4,
+      "fiber": "OS2",
+      "connector": "MPO-12",
+      "reach": 500
+    },
+    "DR4": {
+      "lanes": 4,
+      "active": 8,
+      "fiber": "OS2",
+      "connector": "MPO-12",
+      "reach": 500
+    },
+    "DR8": {
+      "lanes": 8,
+      "active": 16,
+      "fiber": "OS2",
+      "connector": "MPO-16",
+      "reach": 500
+    },
+    "SR4": {
+      "lanes": 4,
+      "active": 8,
+      "fiber": "OM4",
+      "connector": "MPO-12",
+      "reach": 50
+    },
+    "SR8": {
+      "lanes": 8,
+      "active": 16,
+      "fiber": "OM4",
+      "connector": "MPO-16",
+      "reach": 50
+    },
+    "FR4": {
+      "lanes": 4,
+      "active": 2,
+      "fiber": "OS2",
+      "connector": "LC",
+      "reach": 2000
+    },
+    "LR4": {
+      "lanes": 4,
+      "active": 2,
+      "fiber": "OS2",
+      "connector": "LC",
+      "reach": 10000
+    }
+  },
+  "modulePowerW": [
+    {
+      "throughGbps": 400,
+      "typical": 10
+    },
+    {
+      "throughGbps": 800,
+      "typical": 16
+    },
+    {
+      "throughGbps": 1600,
+      "typical": 26
+    }
+  ],
+  "peakFactor": 1.25,
+  "activeCables": {
+    "DAC": {
+      "reach": 3,
+      "typical": 0,
+      "maximum": 0
+    },
+    "AEC": {
+      "reach": 7,
+      "typical": 8,
+      "maximum": 12
+    },
+    "AOC": {
+      "reach": 100,
+      "typical": 10,
+      "maximum": 15
+    }
+  },
+  "stockMeters": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    50,
+    75,
+    100,
+    150,
+    200,
+    300,
+    500,
+    1000,
+    2000,
+    5000,
+    10000
+  ],
+  "parts": [
+    {
+      "model": "DGX B300 Spectrum-X",
+      "form": "OSFP",
+      "pmd": "SR4",
+      "ports": 2,
+      "speed": 400,
+      "sku": "980-9I51A-00NS00",
+      "vendor": "NVIDIA",
+      "evidence": "Table 7 \u00b7 inferred mapping"
+    },
+    {
+      "model": "SN5600",
+      "form": "OSFP",
+      "pmd": "SR4",
+      "ports": 2,
+      "speed": 400,
+      "sku": "980-9I510-F4NS00",
+      "vendor": "NVIDIA",
+      "evidence": "Table 7 \u00b7 inferred mapping"
+    },
+    {
+      "model": "DGX B300 XDR",
+      "form": "OSFP",
+      "pmd": "DR4",
+      "protocol": "InfiniBand",
+      "ports": 1,
+      "speed": 800,
+      "sku": "MMS4A20",
+      "vendor": "NVIDIA",
+      "evidence": "XDR family \u00b7 confirm suffix"
+    },
+    {
+      "model": "Q3400",
+      "form": "OSFP",
+      "pmd": "DR4",
+      "protocol": "InfiniBand",
+      "ports": 2,
+      "speed": 800,
+      "sku": "MMS4A00",
+      "vendor": "NVIDIA",
+      "evidence": "XDR family \u00b7 confirm suffix"
+    }
+  ],
+  "cables": [
+    {
+      "connector": "MPO-12/APC",
+      "fiber": "OM4",
+      "length": 30,
+      "strands": 8,
+      "polarity": "B",
+      "sku": "980-9I570-00N030",
+      "vendor": "NVIDIA",
+      "evidence": "Table 7 \u00b7 MFP7E10-N030"
+    }
+  ],
+  "research": {
+    "rates": [
+      3200,
+      6400
+    ],
+    "lane": 200,
+    "waves": 1,
+    "energy": 5
+  },
+  "compatible": {
+    "100": [
+      "DR1"
+    ],
+    "200": [
+      "DR2"
+    ],
+    "400": [
+      "DR4",
+      "FR4",
+      "LR4",
+      "SR8",
+      "SR4"
+    ],
+    "800": [
+      "DR4",
+      "DR8",
+      "SR8",
+      "FR4"
+    ],
+    "1600": [
+      "DR8"
+    ]
+  }
+}

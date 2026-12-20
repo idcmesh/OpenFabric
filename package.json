@@ -1,0 +1,92 @@
+{
+  "name": "gpu-fabric-planner",
+  "version": "2.0.0",
+  "description": "OpenFabric GPU Fabric Planner for InfiniBand, RoCE and Spectrum-X clusters. Size switches, transceivers and fiber, then export a BOM or topology.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "keywords": [
+    "ai-infrastructure",
+    "gpu-cluster",
+    "infiniband",
+    "roce",
+    "nvidia",
+    "data-center",
+    "optics",
+    "fiber-optics",
+    "network-topology",
+    "bom-calculator",
+    "openfabric",
+    "optical-transceivers"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/idcmesh/OpenFabric.git"
+  },
+  "homepage": "https://idcmesh.com/tools/ai-gpu-cluster-fiber-calculator",
+  "bin": {
+    "gpu-fabric-planner": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./data/*": "./data/*"
+  },
+  "types": "./dist/core/index.d.ts",
+  "files": [
+    "dist/cli.js",
+    "dist/index.js",
+    "dist/core",
+    "dist/data",
+    "data",
+    "docs/ORIGINAL-LICENSE.txt",
+    "NOTICE",
+    "docs/methodology.md",
+    "dist/THIRD-PARTY.txt",
+    "docs/demo.svg",
+    "docs/b300-reference.svg",
+    "docs/fabric.svg",
+    "docs/architecture.md",
+    "examples",
+    "SECURITY.md",
+    "CONTRIBUTING.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/build.mjs && tsc -p tsconfig.types.json",
+    "start": "node scripts/serve.mjs",
+    "dev": "npm run build && npm start",
+    "cli": "tsx cli/index.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "examples": "tsx scripts/examples.ts",
+    "test:dist": "node scripts/check-dist.mjs && node scripts/smoke.mjs && node scripts/smoke.mjs --offline",
+    "check": "npm run typecheck && npm test && npm run build && npm run test:dist",
+    "prepack": "npm run build",
+    "test:safari": "python3 -B scripts/safari.py"
+  },
+  "devDependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "0.546.0",
+    "exceljs": "4.4.0",
+    "papaparse": "5.7.2",
+    "fflate": "0.8.4",
+    "tsx": "4.23.16",
+    "esbuild": "0.28.2",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@types/papaparse": "5.5.3",
+    "@types/node": "22.20.8",
+    "typescript": "7.1.2",
+    "jsdom": "26.1.0",
+    "@testing-library/dom": "10.4.1",
+    "fake-indexeddb": "6.2.9"
+  },
+  "bugs": {
+    "url": "https://github.com/idcmesh/OpenFabric/issues"
+  }
+}

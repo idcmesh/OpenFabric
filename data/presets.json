@@ -1,0 +1,160 @@
+{
+  "DGX B300 Spectrum-X": {
+    "gpu": "B300",
+    "settings": {}
+  },
+  "DGX B300 XDR": {
+    "gpu": "B300-XDR",
+    "settings": {
+      "planes": 1,
+      "pmd": "Auto",
+      "upPmd": "Auto",
+      "protocol": "InfiniBand",
+      "leaf": "Q3400",
+      "spine": "Q3400",
+      "core": "Q3400",
+      "attenuation": 0.4,
+      "down": 800,
+      "up": 800,
+      "back": 800
+    }
+  },
+  "DGX H100": {
+    "gpu": "H100",
+    "settings": {
+      "planes": 1,
+      "pmd": "Auto",
+      "upPmd": "Auto",
+      "protocol": "InfiniBand",
+      "leaf": "QM9700",
+      "spine": "QM9700",
+      "core": "QM9700",
+      "attenuation": 0.4
+    }
+  },
+  "DGX H200": {
+    "gpu": "H200",
+    "settings": {
+      "planes": 1,
+      "pmd": "Auto",
+      "upPmd": "Auto",
+      "protocol": "InfiniBand",
+      "leaf": "QM9700",
+      "spine": "QM9700",
+      "core": "QM9700",
+      "attenuation": 0.4
+    }
+  },
+  "DGX B200": {
+    "gpu": "B200",
+    "settings": {
+      "planes": 1,
+      "pmd": "Auto",
+      "upPmd": "Auto",
+      "protocol": "InfiniBand",
+      "leaf": "QM9700",
+      "spine": "QM9700",
+      "core": "QM9700",
+      "attenuation": 0.4
+    }
+  },
+  "GB200 NVL72": {
+    "gpu": "GB200",
+    "settings": {
+      "planes": 1,
+      "pmd": "Auto",
+      "upPmd": "Auto",
+      "protocol": "InfiniBand",
+      "leaf": "QM9700",
+      "spine": "QM9700",
+      "core": "QM9700",
+      "attenuation": 0.4,
+      "quantity": 2304,
+      "topology": "3-Tier"
+    }
+  },
+  "GB300 NVL72": {
+    "gpu": "GB300",
+    "settings": {
+      "planes": 1,
+      "pmd": "Auto",
+      "upPmd": "Auto",
+      "protocol": "InfiniBand",
+      "leaf": "Q3400",
+      "spine": "Q3400",
+      "core": "Q3400",
+      "attenuation": 0.4,
+      "down": 800,
+      "up": 800,
+      "back": 800,
+      "quantity": 2304
+    }
+  },
+  "HGX B300 Custom": {
+    "gpu": "HGX B300",
+    "settings": {
+      "planes": 1,
+      "pmd": "Auto",
+      "upPmd": "Auto",
+      "protocol": "Ethernet",
+      "leaf": "Custom",
+      "spine": "Custom",
+      "core": "Custom",
+      "attenuation": 0.4,
+      "redundancy": 1,
+      "quantity": 1024,
+      "down": 800,
+      "up": 800,
+      "back": 800
+    }
+  },
+  "Vera Rubin NVL72": {
+    "gpu": "Vera Rubin",
+    "settings": {
+      "planes": 1,
+      "pmd": "Auto",
+      "upPmd": "Auto",
+      "protocol": "InfiniBand",
+      "leaf": "Q3400",
+      "spine": "Q3400",
+      "core": "Q3400",
+      "attenuation": 0.4,
+      "down": 800,
+      "up": 800,
+      "back": 800,
+      "quantity": 2304,
+      "topology": "3-Tier"
+    }
+  },
+  "Meta-style RoCE": {
+    "gpu": "Generic",
+    "settings": {
+      "planes": 1,
+      "pmd": "Auto",
+      "upPmd": "Auto",
+      "protocol": "RoCEv2",
+      "leaf": "Custom",
+      "spine": "Custom",
+      "core": "Custom",
+      "attenuation": 0.4,
+      "redundancy": 1,
+      "quantity": 1024,
+      "ratio": 2
+    }
+  },
+  "Custom Architecture": {
+    "gpu": "Generic",
+    "settings": {
+      "planes": 1,
+      "pmd": "Auto",
+      "upPmd": "Auto",
+      "protocol": "Ethernet",
+      "leaf": "Custom",
+      "spine": "Custom",
+      "core": "Custom",
+      "attenuation": 0.4,
+      "redundancy": 1,
+      "quantity": 1024
+    }
+  }
+}

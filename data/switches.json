@@ -1,0 +1,82 @@
+{
+  "version": "2026.12.21",
+  "switches": {
+    "QM9700": {
+      "protocol": "IB",
+      "slots": 32,
+      "ports": {
+        "400": 2
+      },
+      "kind": "Twin",
+      "vendor": "NVIDIA"
+    },
+    "Q3400": {
+      "protocol": "IB",
+      "slots": 72,
+      "ports": {
+        "800": 2
+      },
+      "kind": "Twin",
+      "vendor": "NVIDIA"
+    },
+    "Q3450": {
+      "protocol": "IB",
+      "slots": 144,
+      "ports": {
+        "800": 1
+      },
+      "kind": "CPO",
+      "vendor": "NVIDIA"
+    },
+    "SN5600": {
+      "protocol": "Ethernet",
+      "slots": 64,
+      "ports": {
+        "400": 2,
+        "800": 1
+      },
+      "kind": "Breakout",
+      "skuByPreset": {
+        "DGX B300 Spectrum-X": "920-9N42F-00RI-KC0"
+      },
+      "vendor": "NVIDIA"
+    },
+    "SN6600-LD": {
+      "protocol": "Ethernet",
+      "slots": 64,
+      "ports": {
+        "800": 2
+      },
+      "kind": "Twin",
+      "vendor": "NVIDIA"
+    },
+    "SN6810-LD": {
+      "protocol": "Ethernet",
+      "slots": 128,
+      "ports": {
+        "800": 1
+      },
+      "kind": "CPO",
+      "vendor": "NVIDIA"
+    },
+    "SN6800-LD": {
+      "protocol": "Ethernet",
+      "slots": 512,
+      "ports": {
+        "800": 1
+      },
+      "kind": "CPO",
+      "vendor": "NVIDIA"
+    }
+  },
+  "auto": {
+    "IB": {
+      "400": "QM9700",
+      "800": "Q3400"
+    },
+    "Ethernet": {
+      "400": "SN5600",
+      "800": "SN5600"
+    }
+  }
+}

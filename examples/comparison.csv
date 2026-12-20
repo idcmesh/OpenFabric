@@ -1,0 +1,4 @@
+﻿"GPU","Fabric","Link","Installed GPU","Links","Modules","Installed strands","Optics kW"
+"H100","InfiniBand","400G","1024","2048","2048","16384","32.768"
+"B300","RoCEv2","800G","1024","2048","4096","16384","65.536"
+"Vera Rubin","RoCEv2","1600G","1080","2232","4464","35712","116.064"

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 282 46" width="282" height="46" role="img" aria-label="Open the IDCmesh calculator">
+  <rect width="282" height="46" rx="8" fill="#036579"/>
+  <g fill="none" stroke="#a5fff1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6">
+    <rect x="21" y="13" width="8" height="6" rx="1.5"/>
+    <rect x="14" y="27" width="8" height="6" rx="1.5"/>
+    <rect x="28" y="27" width="8" height="6" rx="1.5"/>
+    <path d="M25 19v4m-7 4v-4h14v4M250 29l12-12m-10 0h10v10"/>
+  </g>
+  <text x="141" y="28.5" fill="white" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold">Open the IDCmesh calculator</text>
+</svg>

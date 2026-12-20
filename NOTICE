@@ -1,0 +1,8 @@
+GPU Fabric Planner 2.0
+Independent distribution of the IDCmesh OpenFabric V2.0 calculator.
+The core, web and regression fixtures were adapted in December 2026 for a
+data-driven library, CLI, neutral web interface and offline distribution.
+The original distribution carried Apache-2.0. Its license is retained in
+docs/ORIGINAL-LICENSE.txt. The MIT grant covers the project authors' code.
+Third-party dependencies, documentation and trademarks retain their own terms.
+See dist/THIRD-PARTY.txt after building for bundled dependency notices.
